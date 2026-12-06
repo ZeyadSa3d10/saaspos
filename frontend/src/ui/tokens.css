@@ -1,0 +1,205 @@
+/* ==========================================================================
+   Design tokens. Light is the default; dark overrides under [data-theme='dark'].
+   Never hard-code colours in components: use these variables.
+   ========================================================================== */
+
+:root {
+  /* ---- Accent (calm teal) ---- */
+  --accent-50: #f0fdfa;
+  --accent-100: #ccfbf1;
+  --accent-200: #99f6e4;
+  --accent-300: #5eead4;
+  --accent-400: #2dd4bf;
+  --accent-500: #14b8a6;
+  --accent-600: #0d9488;
+  --accent-700: #0f766e;
+  --accent-800: #115e59;
+  --accent-900: #134e4a;
+
+  /* ---- Typography ---- */
+  --font-sans: 'Inter', 'Cairo', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --leading-tight: 1.25;
+  --leading-normal: 1.55;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* ---- Spacing (4px scale) ---- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* ---- Radius ---- */
+  --radius-xs: 6px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 999px;
+
+  /* ---- Z-index ---- */
+  --z-base: 1;
+  --z-sticky: 100;
+  --z-nav: 200;
+  --z-dropdown: 300;
+  --z-overlay: 400;
+  --z-toast: 500;
+  --z-tooltip: 600;
+
+  /* ---- Layout / motion ---- */
+  --sidebar-w: 264px;
+  --sidebar-w-collapsed: 76px;
+  --topbar-h: 64px;
+  --bottomnav-h: 64px;
+  --content-max: 1280px;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --dur-fast: 120ms;
+  --dur: 200ms;
+  --dur-slow: 320ms;
+  --control-h-sm: 34px;
+  --control-h-md: 42px;
+  --control-h-lg: 50px;
+
+  color-scheme: light;
+
+  /* ---- Surfaces ---- */
+  --bg-page: #f5f7fa;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f8fafc;
+  --bg-sunken: #f1f4f8;
+  --bg-hover: #f1f5f9;
+  --bg-overlay: rgba(15, 23, 42, 0.45);
+
+  --border: #e6eaf0;
+  --border-strong: #cfd6e0;
+
+  --text: #0f172a;
+  --text-2: #475569;
+  --text-3: #64748b;
+  --text-disabled: #9aa6b8;
+  --text-inverse: #ffffff;
+
+  /* ---- Accent roles ---- */
+  --accent: var(--accent-700);
+  --accent-hover: var(--accent-800);
+  --accent-active: var(--accent-900);
+  --accent-contrast: #ffffff;
+  --accent-soft: var(--accent-50);
+  --accent-soft-hover: var(--accent-100);
+  --accent-text: var(--accent-700);
+  --accent-ring: var(--accent-500);
+
+  /* ---- Semantic ---- */
+  --success: #15803d;
+  --success-soft: #ecfdf3;
+  --success-border: #b7ebc9;
+  --success-text: #166534;
+  --warning: #b45309;
+  --warning-soft: #fffaeb;
+  --warning-border: #fde2a1;
+  --warning-text: #92400e;
+  --danger: #dc2626;
+  --danger-hover: #b91c1c;
+  --danger-soft: #fef2f2;
+  --danger-border: #fecaca;
+  --danger-text: #b91c1c;
+  --info: #2563eb;
+  --info-soft: #eff6ff;
+  --info-border: #bfdbfe;
+  --info-text: #1d4ed8;
+
+  /* ---- Shadows ---- */
+  --shadow-xs: 0 1px 2px rgba(16, 24, 40, 0.05);
+  --shadow-sm: 0 1px 3px rgba(16, 24, 40, 0.07), 0 1px 2px rgba(16, 24, 40, 0.04);
+  --shadow-md: 0 6px 16px -4px rgba(16, 24, 40, 0.08), 0 2px 6px -2px rgba(16, 24, 40, 0.05);
+  --shadow-lg: 0 18px 40px -12px rgba(16, 24, 40, 0.18), 0 6px 14px -6px rgba(16, 24, 40, 0.08);
+  --shadow-focus: 0 0 0 4px color-mix(in srgb, var(--accent-ring) 22%, transparent);
+
+  /* ---- Charts ---- */
+  --chart-1: #0d9488;
+  --chart-2: #6366f1;
+  --chart-3: #f59e0b;
+  --chart-4: #ec4899;
+  --chart-5: #0ea5e9;
+  --chart-6: #8b5cf6;
+  --chart-grid: #e8ecf2;
+  --chart-axis: #64748b;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg-page: #0a101d;
+  --bg-surface: #111a2c;
+  --bg-subtle: #152036;
+  --bg-sunken: #0d1526;
+  --bg-hover: #1a2640;
+  --bg-overlay: rgba(2, 6, 14, 0.66);
+
+  --border: #223049;
+  --border-strong: #33435f;
+
+  --text: #e8edf6;
+  --text-2: #b5c0d4;
+  --text-3: #8d9bb5;
+  --text-disabled: #5b6a85;
+  --text-inverse: #0a101d;
+
+  --accent: var(--accent-500);
+  --accent-hover: var(--accent-400);
+  --accent-active: var(--accent-300);
+  --accent-contrast: #032b27;
+  --accent-soft: rgba(45, 212, 191, 0.12);
+  --accent-soft-hover: rgba(45, 212, 191, 0.2);
+  --accent-text: var(--accent-300);
+  --accent-ring: var(--accent-400);
+
+  --success: #4ade80;
+  --success-soft: rgba(74, 222, 128, 0.12);
+  --success-border: rgba(74, 222, 128, 0.3);
+  --success-text: #86efac;
+  --warning: #fbbf24;
+  --warning-soft: rgba(251, 191, 36, 0.12);
+  --warning-border: rgba(251, 191, 36, 0.3);
+  --warning-text: #fcd34d;
+  --danger: #f87171;
+  --danger-hover: #fca5a5;
+  --danger-soft: rgba(248, 113, 113, 0.12);
+  --danger-border: rgba(248, 113, 113, 0.32);
+  --danger-text: #fca5a5;
+  --info: #60a5fa;
+  --info-soft: rgba(96, 165, 250, 0.12);
+  --info-border: rgba(96, 165, 250, 0.3);
+  --info-text: #93c5fd;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.45), 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 20px -6px rgba(0, 0, 0, 0.55), 0 2px 6px -2px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 24px 48px -12px rgba(0, 0, 0, 0.65), 0 6px 14px -6px rgba(0, 0, 0, 0.5);
+
+  --chart-1: #2dd4bf;
+  --chart-2: #818cf8;
+  --chart-3: #fbbf24;
+  --chart-4: #f472b6;
+  --chart-5: #38bdf8;
+  --chart-6: #a78bfa;
+  --chart-grid: #1f2c45;
+  --chart-axis: #8d9bb5;
+}

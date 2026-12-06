@@ -1,0 +1,14 @@
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\core\bin\Debug\net10.0\SaaSPos.Core.deps.json
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\core\bin\Debug\net10.0\SaaSPos.Core.dll
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\core\bin\Debug\net10.0\SaaSPos.Core.pdb
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\core\obj\Debug\net10.0\SaaSPos.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\core\obj\Debug\net10.0\SaaSPos.Core.AssemblyInfoInputs.cache
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\core\obj\Debug\net10.0\SaaSPos.Core.AssemblyInfo.cs
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\core\obj\Debug\net10.0\SaaSPos.Core.csproj.CoreCompileInputs.cache
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\core\obj\Debug\net10.0\SaaSPos.Core.dll
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\core\obj\Debug\net10.0\refint\SaaSPos.Core.dll
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\core\obj\Debug\net10.0\SaaSPos.Core.pdb
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\core\obj\Debug\net10.0\ref\SaaSPos.Core.dll
+C:\Users\zeyad\.gemini\antigravity\brain\13e6fa70-0700-42e7-8707-6dbcf456d17a\scratch\verify-api-build\SaaSPos.Core.deps.json
+C:\Users\zeyad\.gemini\antigravity\brain\13e6fa70-0700-42e7-8707-6dbcf456d17a\scratch\verify-api-build\SaaSPos.Core.dll
+C:\Users\zeyad\.gemini\antigravity\brain\13e6fa70-0700-42e7-8707-6dbcf456d17a\scratch\verify-api-build\SaaSPos.Core.pdb

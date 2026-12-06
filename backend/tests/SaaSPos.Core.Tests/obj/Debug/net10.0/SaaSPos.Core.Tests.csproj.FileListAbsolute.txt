@@ -1,0 +1,17 @@
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\tests\SaaSPos.Core.Tests\bin\Debug\net10.0\SaaSPos.Core.Tests.deps.json
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\tests\SaaSPos.Core.Tests\bin\Debug\net10.0\SaaSPos.Core.Tests.runtimeconfig.json
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\tests\SaaSPos.Core.Tests\bin\Debug\net10.0\SaaSPos.Core.Tests.dll
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\tests\SaaSPos.Core.Tests\bin\Debug\net10.0\SaaSPos.Core.Tests.pdb
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\tests\SaaSPos.Core.Tests\bin\Debug\net10.0\SaaSPos.Core.dll
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\tests\SaaSPos.Core.Tests\bin\Debug\net10.0\SaaSPos.Core.pdb
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\tests\SaaSPos.Core.Tests\obj\Debug\net10.0\SaaSPos.Core.Tests.csproj.AssemblyReference.cache
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\tests\SaaSPos.Core.Tests\obj\Debug\net10.0\SaaSPos.Core.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\tests\SaaSPos.Core.Tests\obj\Debug\net10.0\SaaSPos.Core.Tests.AssemblyInfoInputs.cache
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\tests\SaaSPos.Core.Tests\obj\Debug\net10.0\SaaSPos.Core.Tests.AssemblyInfo.cs
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\tests\SaaSPos.Core.Tests\obj\Debug\net10.0\SaaSPos.Core.Tests.csproj.CoreCompileInputs.cache
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\tests\SaaSPos.Core.Tests\obj\Debug\net10.0\SaaSPos..43A27EF4.Up2Date
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\tests\SaaSPos.Core.Tests\obj\Debug\net10.0\SaaSPos.Core.Tests.dll
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\tests\SaaSPos.Core.Tests\obj\Debug\net10.0\refint\SaaSPos.Core.Tests.dll
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\tests\SaaSPos.Core.Tests\obj\Debug\net10.0\SaaSPos.Core.Tests.pdb
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\tests\SaaSPos.Core.Tests\obj\Debug\net10.0\SaaSPos.Core.Tests.genruntimeconfig.cache
+C:\Users\zeyad\OneDrive\سطح المكتب\SaaSPos\backend\tests\SaaSPos.Core.Tests\obj\Debug\net10.0\ref\SaaSPos.Core.Tests.dll

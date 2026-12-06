@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "SaaSPos.Core.Tests/1.0.0": {
+        "dependencies": {
+          "SaaSPos.Core": "1.0.0"
+        },
+        "runtime": {
+          "SaaSPos.Core.Tests.dll": {}
+        }
+      },
+      "SaaSPos.Core/1.0.0": {
+        "runtime": {
+          "SaaSPos.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SaaSPos.Core.Tests/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SaaSPos.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
